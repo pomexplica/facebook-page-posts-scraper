@@ -6,7 +6,7 @@ Get the public posts of any Facebook page: text, date, link, total reactions and
 
 Get the **public posts of any Facebook page** as clean JSON: the text, the date, the post link, the **total reactions and each reaction type** (like, love, care, haha, wow, sad, angry), the number of comments and shares, and the photo and video links. Give a page link, its name or its numeric ID.
 
-**No login, no cookies, no Facebook account. You pay only for posts delivered.** Pages that do not exist or are not public are listed with the reason and never charged.
+**No login or cookies needed from you. You pay only for posts delivered.** Pages that do not exist or are not public are listed with the reason and never charged.
 
 ## What you get
 
