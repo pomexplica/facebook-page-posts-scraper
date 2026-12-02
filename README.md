@@ -167,7 +167,7 @@ No start fee. Set a maximum cost per run in the Apify console, or use `maxPostsP
 
 **Does it work for groups or personal profiles?** It is made for pages. Groups need login and are not supported. Public profiles of public figures may work.
 
-**Is it legal?** The Actor reads only public posts that Facebook shows to anyone. You are responsible for how you use the data.
+**Is it legal?** Web scraping is legal if you are extracting publicly available data. The Actor reads only public posts that Facebook shows to anyone. You are responsible for how you use the data.
 
 ---
 
