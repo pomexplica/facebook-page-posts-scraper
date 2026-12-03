@@ -161,7 +161,7 @@ No start fee. Set a maximum cost per run in the Apify console, or use `maxPostsP
 
 ## FAQ
 
-**Do I need a Facebook account or cookies?** No. The Actor reads only what Facebook shows to anyone who opens the page without logging in.
+**Do I need a Facebook account or cookies?** No. You only need the page link, name or ID.
 
 **How fast is it?** Facebook sends 3 posts per request. 15 posts of one page took 14 to 29 seconds in our tests, 10 posts about 12 seconds.
 
